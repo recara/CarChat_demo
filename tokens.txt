@@ -1,0 +1,11 @@
+# Токены для тестирования бота
+# Скопируйте эти значения в файл .env
+
+# Telegram Bot Token
+TELEGRAM_BOT_TOKEN=8258338909:AAFDh6F71h7izvOd7USnUtQgyPEUQR_rhKs
+
+# Yandex Cloud Configuration
+YANDEX_CLOUD_FOLDER_ID=b1ga94okgf6e5d8edu0u
+YANDEX_CLOUD_API_KEY=AQVNxx-T0L_bEyP5acxW434rkunFLXC7wYTtUFeX
+YANDEX_CLOUD_MODEL=gpt-oss-20b/latest
+
